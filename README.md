@@ -9,13 +9,13 @@
 
 </div>
 
-## 01 / Sobre mí
+## Sobre mí
 
 Soy **Marcos Cernadas Valiño**, estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
 
 Me interesa la programación orientada a objetos, el desarrollo de aplicaciones, el diseño de interfaces y la integración de bases de datos. En este perfil reúno los conocimientos y las prácticas de mi formación.
 
-## 02 / Stack tecnológico
+## Stack tecnológico
 
 <div align="center">
 
@@ -44,11 +44,7 @@ Me interesa la programación orientada a objetos, el desarrollo de aplicaciones,
 
 </div>
 
-## 03 / Actividad
-
 <div align="center">
-
-<img width="100%" alt="Gráfico de contribuciones de SHADERGUM" src="https://github-readme-activity-graph.vercel.app/graph?username=SHADERGUM&amp;bg_color=0d1728&amp;color=cbd5e1&amp;line=38bdf8&amp;point=f8fafc&amp;area=true&amp;area_color=1e3a5f&amp;hide_border=true&amp;custom_title=GitHub%20Activity"/>
 
 [![Repositorios](https://img.shields.io/badge/Explorar_repositorios-0B1120?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SHADERGUM?tab=repositories)
 
